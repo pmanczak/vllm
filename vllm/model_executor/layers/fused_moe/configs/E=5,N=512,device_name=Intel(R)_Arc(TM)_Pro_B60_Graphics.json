@@ -4,6 +4,7 @@
         "BLOCK_SIZE_M": 128,
         "BLOCK_SIZE_N": 64,
         "BLOCK_SIZE_K": 32,
+        "GROUP_SIZE_M": 1,
         "num_warps": 4,
         "num_stages": 4,
         "grf_mode": "256"
@@ -12,6 +13,7 @@
         "BLOCK_SIZE_M": 128,
         "BLOCK_SIZE_N": 128,
         "BLOCK_SIZE_K": 32,
+        "GROUP_SIZE_M": 1,
         "num_warps": 8,
         "num_stages": 3,
         "grf_mode": "256"
@@ -20,6 +22,7 @@
         "BLOCK_SIZE_M": 128,
         "BLOCK_SIZE_N": 64,
         "BLOCK_SIZE_K": 32,
+        "GROUP_SIZE_M": 1,
         "num_warps": 4,
         "num_stages": 3,
         "grf_mode": "256"
@@ -28,6 +31,7 @@
         "BLOCK_SIZE_M": 64,
         "BLOCK_SIZE_N": 128,
         "BLOCK_SIZE_K": 32,
+        "GROUP_SIZE_M": 1,
         "num_warps": 4,
         "num_stages": 3,
         "grf_mode": "256"
@@ -36,6 +40,7 @@
         "BLOCK_SIZE_M": 128,
         "BLOCK_SIZE_N": 128,
         "BLOCK_SIZE_K": 32,
+        "GROUP_SIZE_M": 1,
         "num_warps": 8,
         "num_stages": 4,
         "grf_mode": "256"
@@ -44,6 +49,7 @@
         "BLOCK_SIZE_M": 128,
         "BLOCK_SIZE_N": 128,
         "BLOCK_SIZE_K": 32,
+        "GROUP_SIZE_M": 1,
         "num_warps": 8,
         "num_stages": 3,
         "grf_mode": "256"
